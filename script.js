@@ -1,7 +1,10 @@
-//your JS code here. If required.
-const paragrap=document.getElementById("status")
-const button=document.getElementById("enterBtn")
+const paragrap = document.getElementById("status");
+const button = document.getElementById("enterBtn");
 
-button.addEventListener("click",function(event){
-    paragrap.innerText="Entered Metaverse"
-})
+button.addEventListener("click", function() {
+    const newHeading = document.createElement("h1");
+    newHeading.id = "status";
+    newHeading.innerText = "Entered Metaverse";
+
+    paragrap.replaceWith(newHeading);
+});
